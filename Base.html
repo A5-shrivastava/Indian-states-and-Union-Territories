@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore India — Fun Facts for Kids!</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --saffron:#FF9933;
+  --white:#ffffff;
+  --green:#138808;
+  --navy:#0B3D91;
+  --sky:#4FC3F7;
+  --sun:#FFC93C;
+  --pink:#FF6F91;
+  --cream:#FFF8EC;
+  --ink:#2B2140;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Quicksand',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--cream);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+h1,h2,h3,.display{
+  font-family:'Baloo 2',cursive;
+}
+
+/* ===== HEADER ===== */
+
+header{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.5), transparent 40%),
+    linear-gradient(160deg,var(--saffron) 0%, var(--sun) 35%, var(--white) 55%, var(--sky) 75%, var(--green) 100%);
+  text-align:center;
+  padding:30px;
+  position:relative;
+  overflow:hidden;
+}
+
+.chakra{
+  position:absolute;
+  width:140px;
+  height:140px;
+  border:6px dashed var(--navy);
+  border-radius:50%;
+  opacity:.18;
+  animation:spin 18s linear infinite;
+  top:8%;
+  right:8%;
+}
+
+@keyframes spin{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}
+
+.badge{
+  background:var(--white);
+  color:var(--navy);
+  font-family:'Baloo 2',cursive;
+  font-weight:700;
+  padding:8px 22px;
+  border-radius:999px;
+  border:3px solid var(--navy);
+  font-size:15px;
+  letter-spacing:1px;
+  box-shadow:4px 4px 0 var(--navy);
+  transform:rotate(-3deg);
+  margin-bottom:22px;
+}
+
+header h1{
+  font-size:clamp(42px,8vw,78px);
+  color:var(--navy);
+  text-shadow:3px 3px 0 var(--white), 6px 6px 0 rgba(11,61,145,.15);
+  font-weight:800;
+}
+
+header .tagline{
+  margin-top:18px;
+  font-size:clamp(17px,2.4vw,24px);
+  max-width:650px;
+  font-weight:600;
+  color:#3a2f57;
+}
+
+.mascot-row{
+  margin-top:26px;
+  font-size:48px;
+  display:flex;
+  gap:18px;
+}
+
+.mascot-row span{
+  animation:bounce 2s ease-in-out infinite;
+}
+.mascot-row span:nth-child(2){animation-delay:.2s;}
+.mascot-row span:nth-child(3){animation-delay:.4s;}
+.mascot-row span:nth-child(4){animation-delay:.6s;}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-14px);}
+}
+
+button.cta{
+  margin-top:34px;
+  padding:18px 46px;
+  border:none;
+  background:var(--pink);
+  color:white;
+  border-radius:50px;
+  cursor:pointer;
+  font-size:20px;
+  font-family:'Baloo 2',cursive;
+  font-weight:700;
+  box-shadow:0 8px 0 #c94b6a;
+  transition:.15s;
+}
+
+button.cta:hover{
+  transform:translateY(-4px);
+  background:#ff8aa8;
+}
+
+button.cta:active{
+  transform:translateY(4px);
+  box-shadow:0 4px 0 #c94b6a;
+}
+
+.scroll-hint{
+  position:absolute;
+  bottom:26px;
+  font-size:28px;
+  animation:bounce 1.6s ease-in-out infinite;
+  color:var(--navy);
+}
+
+/* ===== SECTIONS ===== */
+
+section{
+  padding:80px 8%;
+  position:relative;
+}
+
+.title{
+  text-align:center;
+  font-size:clamp(30px,5vw,44px);
+  margin-bottom:12px;
+  color:var(--navy);
+  font-weight:800;
+}
+
+.subtitle{
+  text-align:center;
+  font-size:17px;
+  font-weight:600;
+  color:#6a6483;
+  margin-bottom:44px;
+}
+
+/* Quick Facts */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:26px;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.card{
+  background:var(--white);
+  padding:30px 20px;
+  border-radius:24px;
+  text-align:center;
+  border:4px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);
+  transition:.25s;
+  cursor:default;
+}
+
+.card:nth-child(1){background:#FFE3C2;}
+.card:nth-child(2){background:#CFF4D2;}
+.card:nth-child(3){background:#CDEBFF;}
+.card:nth-child(4){background:#FFD6E8;}
+
+.card:hover{
+  transform:translate(-4px,-6px);
+  box-shadow:10px 10px 0 var(--ink);
+}
+
+.card .icon{
+  font-size:38px;
+  margin-bottom:6px;
+}
+
+.card h2{
+  font-size:44px;
+  color:var(--navy);
+  font-weight:800;
+}
+
+.card h3{
+  margin-top:6px;
+  font-size:16px;
+  font-weight:600;
+  color:var(--ink);
+}
+
+/* ================= MAP + VIDEO ================= */
+
+.map-wrap{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:34px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.map{
+  position:relative;
+  display:inline-block;
+  padding:16px;
+  background:var(--white);
+  border-radius:26px;
+  border:4px solid var(--ink);
+  box-shadow:8px 8px 0 var(--ink);
+  transform:rotate(-1deg);
+  width:520px;
+  max-width:90vw;
+}
+
+.map img{
+  width:100%;
+  border-radius:16px;
+  display:block;
+  pointer-events:none;
+  user-select:none;
+}
+
+.sticker{
+  position:absolute;
+  font-size:34px;
+  background:var(--sun);
+  border-radius:50%;
+  padding:8px;
+  border:3px solid var(--ink);
+  z-index:3;
+}
+
+.s1{ top:-18px; left:-18px; }
+.s2{ bottom:-18px; right:-18px; background:var(--pink); }
+
+.map-pin{
+  position:absolute;
+  width:26px;
+  height:26px;
+  background:var(--pink);
+  border:3px solid var(--ink);
+  border-radius:50% 50% 50% 0;
+  transform:translate(-50%,-100%) rotate(-45deg);
+  cursor:pointer;
+  z-index:2;
+  transition:.2s;
+  box-shadow:2px 2px 0 rgba(0,0,0,.2);
+}
+
+.map-pin::after{
+  content:"";
+  position:absolute;
+  top:5px;
+  left:5px;
+  width:10px;
+  height:10px;
+  background:white;
+  border-radius:50%;
+}
+
+.map-pin:hover,
+.map-pin.active{
+  background:var(--green);
+  transform:translate(-50%,-100%) rotate(-45deg) scale(1.25);
+}
+
+.map-pin .pin-label{
+  position:absolute;
+  top:-28px;
+  left:50%;
+  transform:translateX(-50%) rotate(45deg);
+  background:var(--navy);
+  color:white;
+  font-family:'Baloo 2',cursive;
+  font-size:11px;
+  font-weight:700;
+  padding:3px 9px;
+  border-radius:8px;
+  white-space:nowrap;
+  opacity:0;
+  pointer-events:none;
+  transition:.2s;
+}
+
+.map-pin:hover .pin-label{
+  opacity:1;
+}
+
+.video-panel{
+  width:400px;
+  max-width:90vw;
+  background:var(--white);
+  padding:22px;
+  border-radius:26px;
+  border:4px solid var(--ink);
+  box-shadow:8px 8px 0 var(--ink);
+}
+
+.video-panel h2{
+  text-align:center;
+  color:var(--navy);
+  margin-bottom:14px;
+  font-size:22px;
+}
+
+.video-frame-wrap{
+  position:relative;
+  width:100%;
+  padding-top:56.25%;
+  border-radius:15px;
+  overflow:hidden;
+  background:#000;
+}
+
+.video-frame-wrap iframe{
+  position:absolute;
+  top:0;left:0;
+  width:100%;
+  height:100%;
+  border:none;
+}
+
+.video-placeholder{
+  position:absolute;
+  top:0;left:0;
+  width:100%;
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  gap:8px;
+  color:white;
+  font-family:'Baloo 2',cursive;
+  font-size:16px;
+  text-align:center;
+  padding:20px;
+}
+
+.video-placeholder span{
+  font-size:34px;
+}
+
+.video-panel p{
+  margin-top:15px;
+  text-align:center;
+  font-size:16px;
+  font-weight:600;
+  line-height:1.5;
+}
+
+/* Gallery */
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:24px;
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.gallery figure{
+  border-radius:22px;
+  overflow:hidden;
+  border:4px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);
+  background:var(--white);
+  transition:.25s;
+}
+
+.gallery figure:hover{
+  transform:translateY(-6px) rotate(-1deg);
+}
+
+.gallery img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  display:block;
+}
+
+.gallery figcaption{
+  padding:12px 14px;
+  font-weight:700;
+  font-family:'Baloo 2',cursive;
+  color:var(--navy);
+  font-size:16px;
+  text-align:center;
+}
+
+/* Fun fact */
+
+.funfact-wrap{
+  display:flex;
+  justify-content:center;
+}
+
+.funfact{
+  background:var(--navy);
+  color:white;
+  max-width:760px;
+  padding:38px 34px;
+  border-radius:26px;
+  font-size:clamp(19px,2.6vw,25px);
+  font-weight:700;
+  font-family:'Baloo 2',cursive;
+  text-align:center;
+  border:4px solid var(--ink);
+  box-shadow:8px 8px 0 var(--sun);
+  transition:.3s;
+}
+
+.funfact-label{
+  display:block;
+  font-size:14px;
+  letter-spacing:2px;
+  color:var(--sun);
+  margin-bottom:10px;
+  font-family:'Quicksand',sans-serif;
+  font-weight:700;
+}
+
+/* Quiz */
+
+.quiz-box{
+  max-width:640px;
+  margin:0 auto;
+  background:var(--white);
+  border-radius:26px;
+  border:4px solid var(--ink);
+  box-shadow:8px 8px 0 var(--ink);
+  padding:34px;
+  text-align:center;
+}
+
+.quiz-box p.q{
+  font-size:19px;
+  font-weight:700;
+  margin-bottom:22px;
+  color:var(--navy);
+}
+
+.quiz-options{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+.quiz-options button{
+  padding:14px;
+  border-radius:16px;
+  border:3px solid var(--ink);
+  background:var(--cream);
+  font-family:'Quicksand',sans-serif;
+  font-weight:700;
+  font-size:16px;
+  cursor:pointer;
+  transition:.15s;
+}
+
+.quiz-options button:hover{
+  background:#FFE3C2;
+  transform:scale(1.03);
+}
+
+.quiz-options button.correct{
+  background:#CFF4D2;
+  border-color:var(--green);
+}
+
+.quiz-options button.wrong{
+  background:#FFD0D0;
+  border-color:#d33;
+}
+
+.quiz-result{
+  margin-top:18px;
+  font-weight:700;
+  min-height:24px;
+  color:var(--navy);
+}
+
+.quiz-top{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  margin-bottom:18px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.quiz-progress{
+  font-weight:700;
+  font-size:14px;
+  color:#6a6483;
+}
+
+.quiz-options button:disabled{
+  cursor:default;
+  opacity:.9;
+}
+
+.quiz-next{
+  margin-top:20px;
+  padding:12px 32px;
+  border:none;
+  background:var(--navy);
+  color:white;
+  border-radius:40px;
+  font-family:'Baloo 2',cursive;
+  font-weight:700;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 6px 0 #06265c;
+  transition:.15s;
+  display:none;
+}
+
+.quiz-next:hover{
+  transform:translateY(-2px);
+  background:#0f4bb0;
+}
+
+.quiz-next:active{
+  transform:translateY(3px);
+  box-shadow:0 3px 0 #06265c;
+}
+
+.quiz-score{
+  margin-top:16px;
+  font-family:'Baloo 2',cursive;
+  font-size:22px;
+  color:var(--navy);
+  display:none;
+}
+
+.quiz-restart{
+  margin-top:16px;
+  padding:12px 30px;
+  border:none;
+  background:var(--pink);
+  color:white;
+  border-radius:40px;
+  font-family:'Baloo 2',cursive;
+  font-weight:700;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 6px 0 #c94b6a;
+  display:none;
+}
+
+/* Footer */
+
+footer{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:44px 20px;
+  margin-top:20px;
+  border-top:6px dashed var(--sun);
+}
+
+footer h2{
+  font-size:24px;
+  margin-bottom:8px;
+}
+
+footer p{
+  font-weight:600;
+  opacity:.9;
+  margin-top:4px;
+}
+
+footer .flag{
+  font-size:26px;
+  margin-top:10px;
+}
+
+@media(max-width:480px){
+  .quiz-options{grid-template-columns:1fr;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="chakra"></div>
+
+<div class="badge">🎒 A LEARNING ADVENTURE</div>
+
+<h1>Explore India!</h1>
+
+<p class="tagline">
+Get ready for a colourful journey through India's States, Union Territories, and fun facts! 🐘✨
+</p>
+
+<div class="mascot-row">
+  <span>🦚</span><span>🐘</span><span>🌸</span><span>🎈</span>
+</div>
+
+<button class="cta" onclick="scrollToFacts()">Let's Start Exploring! 🚀</button>
+
+<div class="scroll-hint">⬇️</div>
+
+</header>
+
+<section id="facts">
+
+<h2 class="title">Quick Facts 🧭</h2>
+<p class="subtitle">Some numbers to know before we begin!</p>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🏛️</div>
+<h2>28</h2>
+<h3>States</h3>
+</div>
+
+<div class="card">
+<div class="icon">🏝️</div>
+<h2>8</h2>
+<h3>Union Territories</h3>
+</div>
+
+<div class="card">
+<div class="icon">🗣️</div>
+<h2>22</h2>
+<h3>Official Languages</h3>
+</div>
+
+<div class="card">
+<div class="icon">👨‍👩‍👧‍👦</div>
+<h2>140+</h2>
+<h3>Crore Population</h3>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Map of India 🗺️</h2>
+<p class="subtitle">Hover or tap a pin to watch a video of that place!</p>
+
+<div class="map-wrap">
+
+<div class="map">
+<div class="sticker s1">📍</div>
+
+<img src="https://th.bing.com/th/id/R.0c2bdc70ab36406c68d614ed244c5d05?rik=9skddKVZnYvBMQ&riu=http%3a%2f%2fwww.maps-of-india.com%2fwp-content%2fuploads%2f2016%2f03%2fstates-and-union-territories-of-india.jpg&ehk=mXXFJeNdWzvrZ865by5WFkDBbfG%2fjfyG24fI7lQoA2s%3d&risl=&pid=ImgRaw&r=0" alt="Map of India showing states and union territories">
+
+<div id="pinContainer"></div>
+
+<div class="sticker s2">⭐</div>
+</div>
+
+<div class="video-panel">
+
+<h2 id="stateName">🇮🇳 Incredible India</h2>
+
+<div class="video-frame-wrap" id="videoFrameWrap">
+<div class="video-placeholder" id="videoPlaceholder">
+<span>👆</span>
+Hover or tap a pin on the map to play a video!
+</div>
+</div>
+
+<p id="stateInfo">Every state has its own story — go explore!</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Famous Places 🏞️</h2>
+<p class="subtitle">A few beautiful spots to dream about visiting!</p>
+
+<div class="gallery">
+
+<figure>
+<img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="Famous Indian monument">
+<figcaption>Incredible Architecture 🕌</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d" alt="Indian landscape">
+<figcaption>Amazing Nature 🌿</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da" alt="Indian scenery">
+<figcaption>Colourful Culture 🎨</figcaption>
+</figure>
+
+<figure>
+<img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073" alt="Indian heritage site">
+<figcaption>Ancient Wonders 🏰</figcaption>
+</figure>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Did You Know? 💡</h2>
+<p class="subtitle">A new fun fact pops up every few seconds!</p>
+
+<div class="funfact-wrap">
+<div class="funfact">
+<span class="funfact-label">FUN FACT</span>
+<span id="fact">India has 28 States and 8 Union Territories.</span>
+</div>
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Quick Quiz Time! 🎯</h2>
+<p class="subtitle">15 questions, difficulty rising from Class 7 to Class 12!</p>
+
+<div class="quiz-box">
+
+<div class="quiz-top">
+<span class="quiz-progress" id="quizProgress">Question 1 of 15</span>
+</div>
+
+<p class="q" id="quizQuestion">Loading question...</p>
+<div class="quiz-options" id="quizOptions"></div>
+<div class="quiz-result" id="quizResult"></div>
+<button class="quiz-next" id="quizNextBtn" onclick="nextQuestion()">Next Question ➡️</button>
+<div class="quiz-score" id="quizScore"></div>
+<button class="quiz-restart" id="quizRestartBtn" onclick="restartQuiz()">🔁 Play Again</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Made by</h2>
+<p>Anarv Shrivastava</p>
+<p>Class VII 'A'</p>
+<p class="flag"> Thank You! </p>
+
+</footer>
+
+<script>
+
+function scrollToFacts(){
+  document.getElementById("facts").scrollIntoView({behavior:"smooth"});
+}
+
+const facts=[
+  "India has 28 States and 8 Union Territories.",
+  "Chess was invented in India! ♟️",
+  "India is the world's largest democracy. 🇮🇳",
+  "The Peacock is India's National Bird. 🦚",
+  "The Lotus is India's National Flower. 🌸",
+  "India has the highest railway bridge in the world! 🚆",
+  "India celebrates hundreds of festivals every year. 🎉",
+  "The Ganges is one of the longest rivers in India. 🌊"
+];
+
+let i=0;
+const factEl=document.getElementById("fact");
+
+setInterval(()=>{
+  i=(i+1)%facts.length;
+  factEl.style.opacity=0;
+  setTimeout(()=>{
+    factEl.textContent=facts[i];
+    factEl.style.opacity=1;
+  },300);
+},3000);
+
+factEl.style.transition="opacity .3s";
+
+/* ================= MAP PINS + VIDEO ================= */
+/* top/left are % positions over the map image — nudge these if a pin
+   doesn't line up exactly with the state on your map image */
+
+const spots=[
+  { id:"kashmir",   name:"📍 Jammu & Kashmir", info:"Dal Lake, Srinagar — famous for shikara boat rides.", video:"GArmKjlo0Jg", top:"15%",  left:"28%" },
+  { id:"punjab",    name:"📍 Punjab",          info:"Golden Temple, Amritsar — the holiest Sikh shrine.",  video:"m701WKQMeYQ", top:"23%", left:"27%" },
+  { id:"rajasthan", name:"📍 Rajasthan",       info:"Hawa Mahal, Jaipur — the 'Palace of Winds'.",          video:"jSlrNR2hAqc", top:"36%", left:"26%" },
+  { id:"up",        name:"📍 Uttar Pradesh",   info:"Taj Mahal, Agra — a wonder of the world.",             video:"KW0-zRry5XM", top:"34%", left:"48%" },
+  { id:"varanasi",  name:"📍 Varanasi (UP)",   info:"Ganga Ghats — the evening Aarti is magical.",          video:"rDsOi3MByCI", top:"39%", left:"52%" },
+  { id:"goa",       name:"📍 Goa",             info:"Golden beaches and Portuguese-era streets.",           video:"42dYDeE0mK8", top:"70%", left:"21%" },
+  { id:"kerala",    name:"📍 Kerala",          info:"Backwaters of Alappuzha — 'God's Own Country'.",       video:"k0zSkjAqet4", top:"86%", left:"29%" }
+];
+
+const pinContainer=document.getElementById("pinContainer");
+const stateNameEl=document.getElementById("stateName");
+const stateInfoEl=document.getElementById("stateInfo");
+const videoFrameWrap=document.getElementById("videoFrameWrap");
+
+spots.forEach(spot=>{
+  const pin=document.createElement("div");
+  pin.className="map-pin";
+  pin.style.top=spot.top;
+  pin.style.left=spot.left;
+  pin.innerHTML=`<span class="pin-label">${spot.name.replace("📍 ","")}</span>`;
+
+  pin.addEventListener("mouseenter",()=>showSpot(spot,pin));
+  pin.addEventListener("click",()=>showSpot(spot,pin));
+  pin.addEventListener("touchstart",()=>showSpot(spot,pin),{passive:true});
+
+  pinContainer.appendChild(pin);
+});
+
+function showSpot(spot,pinEl){
+  document.querySelectorAll(".map-pin").forEach(p=>p.classList.remove("active"));
+  pinEl.classList.add("active");
+
+  stateNameEl.textContent=spot.name;
+  stateInfoEl.textContent=spot.info;
+
+  videoFrameWrap.innerHTML=`<iframe
+    src="https://www.youtube.com/embed/${spot.video}?autoplay=1&mute=1&rel=0"
+    title="${spot.name}"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>`;
+}
+
+/* ================= QUIZ ================= */
+
+const quizBank=[
+  {
+    level:"CLASS 7",
+    q:"What is India's National Bird?",
+    options:["🦅 Eagle","🦚 Peacock","🦉 Owl","🐦 Sparrow"],
+    correct:1
+  },
+  {
+    level:"CLASS 7",
+    q:"Which is the National Flower of India?",
+    options:["🌹 Rose","🌻 Sunflower","🪷 Lotus","🌼 Marigold"],
+    correct:2
+  },
+  {
+    level:"CLASS 7",
+    q:"How many states does India currently have?",
+    options:["26","28","30","32"],
+    correct:1
+  },
+  {
+    level:"CLASS 8",
+    q:"Which river is known as the 'Sorrow of Bihar' due to frequent flooding?",
+    options:["Ganga","Yamuna","Kosi","Godavari"],
+    correct:2
+  },
+  {
+    level:"CLASS 8",
+    q:"Who is known as the 'Father of the Indian Constitution'?",
+    options:["Mahatma Gandhi","Dr. B.R. Ambedkar","Jawaharlal Nehru","Sardar Patel"],
+    correct:1
+  },
+  {
+    level:"CLASS 9",
+    q:"India's Parliament consists of the President and which two houses?",
+    options:["Lok Sabha & Rajya Sabha","Vidhan Sabha & Vidhan Parishad","Senate & Congress","Panchayat & Municipality"],
+    correct:0
+  },
+  {
+    level:"CLASS 9",
+    q:"Which soil type is most common in the Deccan Plateau, formed from lava flows?",
+    options:["Alluvial soil","Black (regur) soil","Laterite soil","Desert soil"],
+    correct:1
+  },
+  {
+    level:"CLASS 10",
+    q:"The Green Revolution in India during the 1960s mainly boosted production of which crop?",
+    options:["Cotton","Wheat","Jute","Sugarcane"],
+    correct:1
+  },
+  {
+    level:"CLASS 10",
+    q:"Which Article of the Indian Constitution abolishes untouchability?",
+    options:["Article 14","Article 17","Article 21","Article 32"],
+    correct:1
+  },
+  {
+    level:"CLASS 10",
+    q:"Which industry is often called India's 'sunrise sector' for its rapid IT-led growth since the 1990s?",
+    options:["Textile industry","Information Technology","Steel industry","Fishing industry"],
+    correct:1
+  },
+  {
+    level:"CLASS 11",
+    q:"India's Tropic of Cancer passes through how many states?",
+    options:["6","8","10","12"],
+    correct:1
+  },
+  {
+    level:"CLASS 11",
+    q:"Which Five Year Plan focused on the 'Rapid Industrialisation' with the Bombay Plan influence?",
+    options:["First Plan","Second Plan","Fourth Plan","Sixth Plan"],
+    correct:1
+  },
+  {
+    level:"CLASS 12",
+    q:"Which committee's recommendations led to the 73rd Constitutional Amendment on Panchayati Raj?",
+    options:["Balwant Rai Mehta Committee","Sarkaria Commission","Narasimham Committee","Kothari Commission"],
+    correct:0
+  },
+  {
+    level:"CLASS 12",
+    q:"India's economic reforms of 1991 are best described by which set of policies?",
+    options:["Nationalisation, Subsidy, Control","Liberalisation, Privatisation, Globalisation","Protectionism, Rationing, Planning","Federalism, Localisation, Regulation"],
+    correct:1
+  },
+  {
+    level:"CLASS 12",
+    q:"Which Article empowers the President to declare a National Emergency in India?",
+    options:["Article 356","Article 360","Article 352","Article 368"],
+    correct:2
+  }
+];
+
+let currentQ=0;
+let score=0;
+
+const quizQuestionEl=document.getElementById("quizQuestion");
+const quizOptionsEl=document.getElementById("quizOptions");
+const quizResultEl=document.getElementById("quizResult");
+const quizProgressEl=document.getElementById("quizProgress");
+const quizNextBtn=document.getElementById("quizNextBtn");
+const quizScoreEl=document.getElementById("quizScore");
+const quizRestartBtn=document.getElementById("quizRestartBtn");
+
+function loadQuestion(){
+  const item=quizBank[currentQ];
+
+  quizProgressEl.textContent=`Question ${currentQ+1} of ${quizBank.length}`;
+  quizQuestionEl.textContent=`Q: ${item.q}`;
+  quizResultEl.textContent="";
+  quizNextBtn.style.display="none";
+
+  quizOptionsEl.innerHTML="";
+
+  item.options.forEach((opt,idx)=>{
+    const btn=document.createElement("button");
+    btn.textContent=opt;
+    btn.onclick=()=>checkAnswer(btn,idx===item.correct,item);
+    quizOptionsEl.appendChild(btn);
+  });
+}
+
+function checkAnswer(btn,isCorrect,item){
+  const buttons=document.querySelectorAll("#quizOptions button");
+  buttons.forEach(b=>b.disabled=true);
+
+  if(isCorrect){
+    score++;
+    btn.classList.add("correct");
+    quizResultEl.textContent="🎉 Correct! Great job!";
+  }else{
+    btn.classList.add("wrong");
+    quizResultEl.textContent=`❌ Oops! The correct answer is ${item.options[item.correct]}`;
+    buttons[item.correct].classList.add("correct");
+  }
+
+  if(currentQ<quizBank.length-1){
+    quizNextBtn.style.display="inline-block";
+  }else{
+    showFinalScore();
+  }
+}
+
+function nextQuestion(){
+  currentQ++;
+  loadQuestion();
+}
+
+function showFinalScore(){
+  quizScoreEl.style.display="block";
+  quizRestartBtn.style.display="inline-block";
+
+  let msg=`🏁 You scored ${score} / ${quizBank.length}!`;
+  if(score===quizBank.length) msg+=" Perfect score, superstar! 🌟";
+  else if(score>=quizBank.length*0.7) msg+=" Awesome work! 👏";
+  else if(score>=quizBank.length*0.4) msg+=" Good try, keep learning! 📚";
+  else msg+=" Keep practicing, you'll ace it next time! 💪";
+
+  quizScoreEl.textContent=msg;
+}
+
+function restartQuiz(){
+  currentQ=0;
+  score=0;
+  quizScoreEl.style.display="none";
+  quizRestartBtn.style.display="none";
+  loadQuestion();
+}
+
+loadQuestion();
+
+</script>
+
+</body>
+</html>
